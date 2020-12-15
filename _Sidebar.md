@@ -1,4 +1,4 @@
 - [Home](https://github.com/mehrdadrad/tcpprobe/wiki)
 - Helm
 - gRPC integration
-- Sample commands
+- [Sample commands](commands)
