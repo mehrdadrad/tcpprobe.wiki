@@ -2,4 +2,5 @@
 - [Command's options](command's-options)
 - [Helm Chart](helm)
 - gRPC integration
+- TCP info - Socket statistics
 - [Sample commands](sample-commands)
