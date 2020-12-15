@@ -1,4 +1,5 @@
 - [Home](https://github.com/mehrdadrad/tcpprobe/wiki)
+- [Command's options](command)
 - [Helm Chart](helm)
 - gRPC integration
 - [Sample commands](commands)
