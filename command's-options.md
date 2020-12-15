@@ -1,4 +1,4 @@
---ipv6, -6
+--ipv6, -6  
 Connect only to IPv6 address (default: false)
 
 --ipv4, -4   
