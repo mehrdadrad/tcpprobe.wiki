@@ -20,4 +20,35 @@ helm install tcpprobe tcpprobe
 - tcpQuickAckDiable: (bool: false) - Disable quickack mode
 - debug: (bool: false) - Enable/Disable probing logging
 
+## TCPProbe annotations
+Annotations on pods allow a fine control of the probing process.
 
+- tcpprobe/targets
+- tcpprobe/interval (optional)
+- tcpprobe/labels (optional)
+
+```yaml
+apiVersion: apps/v1 
+kind: Deployment
+metadata:
+  name: nginx-deployment
+spec:
+  selector:
+    matchLabels:
+      app: nginx
+  replicas: 1
+  template:
+    metadata:
+      labels:
+        app: nginx
+      annotations:
+        tcpprobe/targets: "http://PODIP:80"
+        tcpprobe/interval: "10s"
+        tcpprobe/labels: '{"app": "nginx"}'
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:latest
+          ports:
+            - containerPort: 80
+```
