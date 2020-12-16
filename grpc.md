@@ -26,6 +26,16 @@ message Stats {
 }
 ```
 
+### Run TCPProbe in gRPC mode
+binary
+```bash
+tcpprobe --grpc
+```
+docker container
+```docker
+docker run -p 8082:8082 mehrdadrad/tcpprobe:latest --grpc
+```
+
 ### Python
 
 ```
