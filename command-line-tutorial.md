@@ -1,9 +1,24 @@
-## Sample commands
+## Command line tutorial
+In case you want to run tcpprobe through docker container you can add the below alias at your shell configuration otherwise you can use the binary file.
+```
+alias tcpprobe='docker run -p 8082:8082 --rm mehrdadrad/tcpprobe:latest'
+```
+* [filter](#filter)
+* [pretty json](#pretty-json)
+
+### Filter
+Filter specific metrics
+```
+tcpprobe -json -filter "Retransmits;TCPConnect;HTTPStatusCode" https://www.google.com
+```
+```json
+{"HTTPStatusCode":200,"Retrans":0,"Retransmits":0,"TCPConnect":6469}
+```
 
 ### Pretty JSON 
 Print out the output in pretty json format
 ```
-docker run --rm mehrdadrad/tcpprobe:latest -json-pretty https://www.google.com
+tcpprobe -json-pretty https://www.google.com
 ```
 ```json
 {
@@ -73,13 +88,4 @@ docker run --rm mehrdadrad/tcpprobe:latest -json-pretty https://www.google.com
   "TCPConnectError": 0,
   "DNSResolveError": 0
 }
-```
-
-### Filter 
-Filter specific metrics
-```
-docker run --rm mehrdadrad/tcpprobe:latest -json -filter "Retransmits;TCPConnect;HTTPStatusCode" https://www.google.com
-```
-```json
-{"HTTPStatusCode":200,"Retrans":0,"Retransmits":0,"TCPConnect":6469}
 ```
