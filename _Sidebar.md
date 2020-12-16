@@ -3,4 +3,4 @@
 - [Helm Chart](helm)
 - [gRPC integration](grpc)
 - [Metrics](metrics)
-- [Sample commands](sample-commands)
+- [CLI tutorial](command-line-tutorial)
