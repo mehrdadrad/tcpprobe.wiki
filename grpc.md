@@ -1,5 +1,31 @@
 ### gRPC integration
 
+### Protobuf
+There are three RPCs to add new target, delete target and get metrics for specific target (stream). you can find the tcpprobe.proto [here](https://github.com/mehrdadrad/tcpprobe/tree/main/proto).
+
+```protobuf
+service TCPProbe {
+    rpc Add(Target) returns (Response){}
+    rpc Delete(Target) returns (Response){}
+    rpc Get(Target) returns (stream Stats) {}
+}
+
+message Target {
+    string addr = 1;
+    string interval = 2;
+    map<string, string> labels = 3;
+}
+
+message Response {
+    int32 code =1;
+    string message = 2;
+}
+
+message Stats {
+   google.protobuf.Struct metrics = 1;
+}
+```
+
 ### Python
 
 ```
