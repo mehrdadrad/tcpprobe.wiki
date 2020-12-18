@@ -27,6 +27,8 @@ Annotations on pods allow a fine control of the probing process.
 - tcpprobe/interval (optional)
 - tcpprobe/labels (optional)
 
+* target's delimiter is double-semicolon
+
 ```yaml
 apiVersion: apps/v1 
 kind: Deployment
