@@ -1,8 +1,8 @@
 You can run TCPProbe as service and load the targets in different ways:
 
 1. Configuration
-2. Command Line
-3. gRPC
+2. Command Line, through gRPC
+3. gRPC with you favorite language
 
 ### Configuration
 ```bash
@@ -22,7 +22,7 @@ targets:
       pop: Los_Angeles
 ```
 
-### Command Line
+### Command Line, through gRPC
 ```bash
 tcpprobe -grpc
 ```
