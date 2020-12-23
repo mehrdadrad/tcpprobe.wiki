@@ -91,5 +91,6 @@ Show metrics descriptions (default: false)
 --config value       
 YAML Config file
 
---check-update
+--check-update       
 Check for update
+ 
