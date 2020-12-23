@@ -86,7 +86,10 @@ Enable grpc (default: false)
 Specify grpc server IP and port (default: ":8082")
 
 --metrics    
-Show metric's descriptions (default: false)
+Show metrics descriptions (default: false)
 
 --config value       
-Config file
+YAML Config file
+
+--check-update
+Check for update
