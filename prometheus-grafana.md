@@ -7,7 +7,7 @@ git clone https://github.com/mehrdadrad/tcpprobe.git
 ```
 2. Change the directory like below:
 ```
-cd scripts/grafana
+cd scripts/demo
 ```
 3. You can add your targets by editing the docker-compose.yml under tcpprobe service (optional)
 ```yaml
