@@ -17,9 +17,13 @@ services:
       - "8081:8081"
       - "8082:8082"
     entrypoint:
-      ["tcpprobe", "-i", "20s", "https://www.google.com", "https://github.com", "https://www.yahoo.com"]
+      ["tcpprobe", "-i", "20s", "https://www.google.com", "https://github.com"]
 ```
 4. run the docker-compose
 ```
 docker-compose up -d
 ```
+5. Open your browser and visit http://localhost:3000 through below credential:
+> user: tcpprobe pass: tcpprobe
+
+Now you need to click on the "TCPProbe demo" pre-provisioned dashboard.
