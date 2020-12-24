@@ -31,4 +31,17 @@ docker-compose up -d
 
 Now you need to click on the "TCPProbe demo" pre-provisioned dashboard.
 
+***
+
+You can talk with running tcpprobe through command line or [your script](https://github.com/mehrdadrad/tcpprobe/wiki/grpc) through gRPC:
+
+Delete target
+```
+tcpprobe del https://www.google.com
+```
+Add target
+```
+tcpprobe add https://www.google.com
+```
+
 _You can shutdown and clean up the demo by docker-compose down_
