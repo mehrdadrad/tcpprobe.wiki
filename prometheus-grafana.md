@@ -1,3 +1,6 @@
+You can run this demo through docker-compose and customize it with your targets quickly.
+> prerequisite: [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/)
+
 1. Clone the tcpprobe repo from github.
 ```
 git clone https://github.com/mehrdadrad/tcpprobe.git
@@ -19,7 +22,7 @@ services:
     entrypoint:
       ["tcpprobe", "-i", "20s", "https://www.google.com", "https://github.com"]
 ```
-4. run the docker-compose
+4. run the demo by below command:
 ```
 docker-compose up -d
 ```
@@ -27,3 +30,5 @@ docker-compose up -d
 > user: tcpprobe pass: tcpprobe
 
 Now you need to click on the "TCPProbe demo" pre-provisioned dashboard.
+
+_You can shutdown and clean up the demo by docker-compose down_
