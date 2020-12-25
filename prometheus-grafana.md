@@ -45,3 +45,6 @@ tcpprobe add https://www.google.com
 ```
 
 _You can shutdown and clean up the demo by docker-compose down_
+
+![tcpprobe_garafana](https://github.com/mehrdadrad/tcpprobe/blob/main/docs/imgs/tcpprobe_grafana_01.png)
+![tcpprobe_garafana](https://github.com/mehrdadrad/tcpprobe/blob/main/docs/imgs/tcpprobe_grafana_02.png)
