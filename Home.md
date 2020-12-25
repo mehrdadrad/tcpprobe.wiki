@@ -8,6 +8,12 @@
 - [Metrics](metrics)
 - [CLI tutorial](command-line-tutorial)
 
+
+***
+
+
+![tcpprobe_garafana](https://github.com/mehrdadrad/tcpprobe/blob/main/docs/imgs/tcpprobe_grafana_01.png)
+![tcpprobe_garafana](https://github.com/mehrdadrad/tcpprobe/blob/main/docs/imgs/tcpprobe_grafana_02.png)
 ![tcpprobe](https://github.com/mehrdadrad/tcpprobe/blob/main/docs/imgs/tcpprobe.png)
 
 
