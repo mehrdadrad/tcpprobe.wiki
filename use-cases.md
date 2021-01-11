@@ -1,0 +1,4 @@
+- Measuring network latency
+- Performance testing for TCP application
+- Health checking
+- Instance troubleshooting
