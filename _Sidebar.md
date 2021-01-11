@@ -1,4 +1,5 @@
 - [Home](https://github.com/mehrdadrad/tcpprobe/wiki)
+- [Use Cases](use-cases)
 - [Command's options](command's-options)
 - [Service](service)
 - [Demo](prometheus-grafana)
