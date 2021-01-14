@@ -1,8 +1,10 @@
 **TCPProbe** is a modern TCP tool and service for network performance observability. It exposes information about socket’s underlying TCP session, TLS and HTTP (more than 60 metrics). you can run it through command line or as a service. the request is highly customizable and you can integrate it with your application through gRPC. it runs in a Kubernetes cluster as cloud native application and by adding annotations on pods allow a fine control of the probing process.
 
+
+
 - [Command's options](command's-options)
 - [Service](service)
-- [Demo](prometheus-grafana)
+- [Demo](prometheus-grafana) ([🎥 video](https://www.youtube.com/watch?v=wqk1cYRPrYI))
 - [Helm Chart](helm)
 - [gRPC integration](grpc)
 - [Metrics](metrics)
