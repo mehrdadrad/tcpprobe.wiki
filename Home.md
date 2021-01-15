@@ -4,7 +4,7 @@
 
 - [Command's options](command's-options)
 - [Service](service)
-- [Demo](prometheus-grafana) ([🎥 video](https://www.youtube.com/watch?v=wqk1cYRPrYI))
+- [Demo](prometheus-grafana) ([🎥 video](https://youtu.be/0Rr2ndrxftw))
 - [Helm Chart](helm)
 - [gRPC integration](grpc)
 - [Metrics](metrics)
